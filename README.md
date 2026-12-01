@@ -1,45 +1,33 @@
-<p align="center">
-  <img src="./banner.png" alt="程茹月 · Frontend Lead" width="100%">
-</p>
+### 你好 👋
 
-<p align="center">
-  企业级前端。架构、核心模块，以及上线之后的问题，我都接着做。
-</p>
+- 💻 : 前端负责人
+- 🎓 : [大连东软信息学院](https://www.neusoft.edu.cn/) · 计算机应用技术
+- ✉️ : [hi@chengruyue.com](mailto:hi@chengruyue.com)
 
-<p align="center">
-  <a href="mailto:hi@chengruyue.com">
-    <img alt="邮箱 hi@chengruyue.com" src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-hi%40chengruyue.com-161616?style=flat-square&labelColor=0C0C0C">
-  </a>
-</p>
+----
 
-<h3 align="center">技术</h3>
+### 做过的系统
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,ts,js,html,css,sass,vite,webpack,nodejs,mysql,git&theme=dark" alt="Vue, TypeScript, JavaScript, HTML, CSS, Sass, Vite, Webpack, Node.js, MySQL, Git">
-</p>
+- **暖流智造**：精密铜管 MES。工艺、模具、探伤、在制品物流，前端从 0 到 1。
+- **销售平台**：报价、合同、采购、仓储。国内外规则和多语言。
+- **人才评价**：人才盘点、晋升、岗位胜任力。后台 4 个模块，前台 5 个模块。
 
-<p align="center">
-  <sub>UnoCSS · Element Plus · Ant Design · Vant · uni-app · 微信小程序 · ECharts</sub>
-</p>
+----
 
-<h3 align="center">做过的系统</h3>
+### 技术
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>01</h3>
-      <strong>暖流智造</strong><br>
-      <sub>精密铜管 MES<br>工艺 · 模具 · 探伤 · 物流</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>02</h3>
-      <strong>销售平台</strong><br>
-      <sub>报价到仓储<br>国内外规则 · 多语言</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>03</h3>
-      <strong>人才评价</strong><br>
-      <sub>盘点 · 晋升 · 胜任力<br>后台 4 块，前台 5 块</sub>
-    </td>
-  </tr>
-</table>
+Vue · TypeScript · JavaScript · HTML / CSS · Vite · uni-app · 微信小程序 · ECharts
+
+----
+
+### Code Stats
+
+![chengchengry's github stats](https://github-readme-stats.vercel.app/api?username=chengchengry&show_icons=true&theme=default)
+
+----
+
+### 联系我
+
+hi@chengruyue.com
+
+想留言的话，可以开一条 [issue](https://github.com/chengchengry/chengchengry/issues)。
